@@ -15,3 +15,5 @@ Will span two lines
 1. James Madison
 2. James Monroe
 3. John Quincy Adams
+
+Yeni hafta eklenen satır 9 Haziran
